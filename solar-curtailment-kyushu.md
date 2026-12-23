@@ -49,3 +49,6 @@ npx @marp-team/marp-cli slides.md --pptx --allow-local-files -o 太陽光出力�
 
 - 数値は2026-10-01の「制御日判定バグ」訂正後のもの（九州715日・沖縄44日）。
 - 最終的な出力制御の判断は電力会社の公式発表を参照する旨を、まとめスライドに明記している。
+
+## Claude モデルを最新版に更新（2026-12-23）
+- `src/forecast_narrative.py` の `MODEL` を `claude-sonnet-5` → `claude-sonnet-5-6`（API直呼びのため固定IDで更新・動作未確認）。

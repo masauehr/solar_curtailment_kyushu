@@ -42,7 +42,7 @@ load_dotenv(ROOT_DIR / ".env")
 
 import anthropic
 
-MODEL = "claude-sonnet-5"
+MODEL = "claude-sonnet-5-6"
 FORECAST_URL_TEMPLATE = "https://www.jma.go.jp/bosai/forecast/data/forecast/{code}.json"
 
 # 九州本土7県の県庁所在地を含む気象庁予報区（コード, 予報区名）。
